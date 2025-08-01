@@ -1,0 +1,17 @@
+{
+  "name": "auto-mint",
+  "version": "2.0.0",
+  "description": "简化的NFT自动化mint工具",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "demo": "node interactive-demo.js"
+  },
+  "keywords": ["mint", "nft", "ethereum", "automation", "web3"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ethers": "^6.8.1",
+    "dotenv": "^16.3.1"
+  }
+}

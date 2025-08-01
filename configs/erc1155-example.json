@@ -1,0 +1,38 @@
+{
+  "name": "Example ERC1155 Token",
+  "description": "示例ERC1155代币合约配置",
+  "type": "ERC1155",
+  "address": "0x1234567890123456789012345678901234567891",
+  "abi": [
+    {
+      "inputs": [
+        {"name": "to", "type": "address"},
+        {"name": "id", "type": "uint256"},
+        {"name": "amount", "type": "uint256"},
+        {"name": "data", "type": "bytes"}
+      ],
+      "name": "mint",
+      "outputs": [],
+      "stateMutability": "payable",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {"name": "account", "type": "address"},
+        {"name": "id", "type": "uint256"}
+      ],
+      "name": "balanceOf",
+      "outputs": [{"name": "", "type": "uint256"}],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "mint": {
+    "method": "mint",
+    "params": ["{{WALLET_ADDRESS}}", 1, 1, "0x"],
+    "value": "0",
+    "gasLimit": 200000
+  },
+  "network": "mainnet",
+  "enabled": false
+}

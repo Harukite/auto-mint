@@ -1,0 +1,55 @@
+{
+  "name": "Sepolia Test NFT",
+  "description": "Sepolia测试网上的简单NFT合约用于mint测试",
+  "type": "ERC721",
+  "address": "0x5FbDB2315678afecb367f032d93F642f64180aa3",
+  "abi": [
+    {
+      "inputs": [
+        {"name": "to", "type": "address"}
+      ],
+      "name": "safeMint",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "totalSupply",
+      "outputs": [{"name": "", "type": "uint256"}],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "name",
+      "outputs": [{"name": "", "type": "string"}],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "symbol",
+      "outputs": [{"name": "", "type": "string"}],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [
+        {"name": "owner", "type": "address"}
+      ],
+      "name": "balanceOf",
+      "outputs": [{"name": "", "type": "uint256"}],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "mint": {
+    "method": "safeMint",
+    "params": ["{{WALLET_ADDRESS}}"],
+    "value": "0",
+    "gasLimit": 150000
+  },
+  "network": "sepolia",
+  "enabled": true
+}

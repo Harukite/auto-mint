@@ -1,0 +1,47 @@
+{
+  "name": "Example ERC721 NFT",
+  "description": "示例ERC721 NFT合约配置",
+  "type": "ERC721",
+  "address": "0xf351614ff81C770CE245609cd3b3eD3dd6E72c2a",
+  "abi": [
+    {
+      "inputs": [
+        {"name": "to", "type": "address"},
+        {"name": "tokenId", "type": "uint256"}
+      ],
+      "name": "mint",
+      "outputs": [],
+      "stateMutability": "payable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "name",
+      "outputs": [{"name": "", "type": "string"}],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "symbol",
+      "outputs": [{"name": "", "type": "string"}],
+      "stateMutability": "view",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "totalSupply",
+      "outputs": [{"name": "", "type": "uint256"}],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "mint": {
+    "method": "mint",
+    "params": ["{{WALLET_ADDRESS}}", "{{AUTO_INCREMENT}}"],
+    "value": "0.01",
+    "gasLimit": 300000
+  },
+  "network": "mainnet",
+  "enabled": false
+}
